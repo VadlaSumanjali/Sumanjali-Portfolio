@@ -1,0 +1,25 @@
+:root {
+  /* Reference-Aligned Editorial Color System */
+  --bg-white: #ffffff;
+  --bg-surface: #f8fafc;
+  --bg-light-blue: #eff6ff;
+  --text-charcoal: #111827;
+  --text-grey: #64748b;
+  --royal-blue: #2563eb;
+  --royal-blue-hover: #1d4ed8;
+  --border-color: #e5e7eb;
+
+  /* Consistent Spacing & Radius Tokens */
+  --container-max: 72rem; /* 1152px */
+  --radius-card: 1.5rem; /* 24px */
+  --radius-control: 9999px;
+
+  /* Reference-Inspired Typography Pairing */
+  --font-anton: 'Anton', Impact, sans-serif;
+  --font-display: 'Inter Tight', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter Tight', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Smooth Motion Curve */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
